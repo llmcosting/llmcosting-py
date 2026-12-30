@@ -63,3 +63,7 @@ def main() -> None:
 
     print("\nCompare 30+ live models across 11 providers: https://llmcosting.com/")
     print("Cloud GPU & VRAM calculators: https://llmcosting.com/gpu-pricing/ | https://llmcosting.com/vram-calculator/\n")
+
+
+if __name__ == "__main__":
+    main()
