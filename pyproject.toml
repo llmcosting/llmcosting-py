@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llmcosting"
+version = "1.0.0"
+description = "Zero-dependency Python CLI & helper to estimate monthly LLM API costs with prompt caching, VRAM sizing, and cloud GPU break-even."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+  { name = "LLMCosting", email = "support@llmcosting.com" }
+]
+keywords = ["llm", "llm-pricing", "prompt-caching", "token-calculator", "gpu-pricing", "vram-calculator", "ai-finops"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://llmcosting.com/"
+"API Calculator" = "https://llmcosting.com/"
+"Cloud GPU Break-Even" = "https://llmcosting.com/gpu-pricing/"
+"VRAM Calculator" = "https://llmcosting.com/vram-calculator/"
+"Compare Models" = "https://llmcosting.com/compare/"
+Repository = "https://github.com/llmcosting/llmcosting-py"
+
+[project.scripts]
+llmcosting = "llmcosting.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
